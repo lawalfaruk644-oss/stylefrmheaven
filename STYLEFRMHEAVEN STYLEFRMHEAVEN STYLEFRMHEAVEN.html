@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>STYLEFRMHEAVEN - Men's Fashion</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,sans-serif;background:#fff;color:#111;line-height:1.6}
+a{text-decoration:none;color:inherit}
+img{max-width:100%;display:block}
+/* HEADER - exactly like VELVETIQUE */
+header{position:sticky;top:0;z-index:100;background:#fff;border-bottom:1px solid #eee;display:flex;align-items:center;justify-content:space-between;padding:14px 30px}
+.logo{font-weight:900;font-size:22px;letter-spacing:1px}
+.logo small{display:block;font-size:10px;letter-spacing:4px;color:#0066FF}
+nav{display:flex;gap:20px;font-size:13px;font-weight:700}
+nav a:hover{color:#0066FF}
+.head-icons{font-size:18px}
+/* HERO - like VELVETIQUE pink box, now black + blue */
+.hero{background:#DCE8FF;padding:50px 30px}
+.hero-box{background:#fff;max-width:500px;padding:30px;border-radius:8px}
+.hero-box small{color:#0066FF;font-weight:800;letter-spacing:2px;font-size:12px}
+.hero-box h1{font-size:36px;line-height:1.1;margin:10px 0}
+.hero-box p{color:#555;font-size:14px}
+.btn-shop{background:#0066FF;color:#fff;border:none;padding:12px 24px;border-radius:5px;font-weight:800;cursor:pointer;margin-top:15px}
+.btn-shop:hover{background:#000}
+/* ABOUT + SERVICES */
+.section{max-width:1200px;margin:auto;padding:50px 30px}
+.sec-title{text-align:center;margin-bottom:25px}
+.sec-title small{color:#0066FF;font-weight:800;letter-spacing:2px;font-size:12px}
+.sec-title h2{font-size:28px}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}
+.about img{width:100%;height:320px;object-fit:cover;border-radius:10px}
+.about h3{font-size:24px}
+.about p{color:#555;font-size:14px;margin:10px 0}
+.about li{list-style:none;margin:6px 0;font-size:14px}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.service{border:1px solid #eee;padding:20px;border-radius:10px;text-align:center}
+.service b{font-size:16px}
+.service p{color:#666;font-size:13px;margin-top:6px}
+@media(max-width:800px){nav{display:none}.about,.services{grid-template-columns:1fr}.hero-box h1{font-size:28px}}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">STYLEFRMHEAVEN<small>MEN'S FASHION</small></div>
+<nav><a href="#home">HOME</a><a href="#about">ABOUT US</a><a href="#services">OUR SERVICES</a><a href="#products">PRODUCTS</a><a href="#contact">CONTACT</a></nav>
+<div class="head-icons">🔍 👤 🛒 <span id="cartCount">0</span></div>
+</header>
+<section class="hero" id="home">
+<div class="hero-box">
+<small>WELCOME TO STYLEFRMHEAVEN</small>
+<h1>Sharp Style.<br>Real Confidence.</h1>
+<p style="color: #3AB6FF; font-family: Impact, Haettenschweiler, 'Franklin Gothic Bold', 'Arial Black', sans-serif; font-size: 18px;">Heaven is not a place it's a Standard</p>
+<a href="#products"><button class="btn-shop">SHOP NOW →</button></a>
+</div>
+</section>
+<section class="section" id="about">
+<div class="about">
+<img src="IMG-20261223-WA0056.jpg" alt="Men fashion">
+<div>
+<div class="sec-title" style="text-align:left;margin:0"><small>ABOUT US</small><h3>Style For Every Man,<br>Every Day.</h3></div>
+<p>STYLEFRMHEAVEN. We don't follow trend we create them</p>
+<ul>
+<li>✅ 100% Original - No Fake</li>
+<li>✅ Quality Fabric - No Fading</li>
+<li>✅ True To Size - S to 3XL</li>
+<li>✅ Fast Delivery Nationwide</li>
+</ul>
+<a href="#products"><button class="btn-shop">SHOP NOW →</button></a>
+</div>
+</div>
+</section>
+<section class="section" id="services" style="padding-top:0">
+<div class="sec-title"><small>OUR SERVICES</small><h2>What We Do For You</h2></div>
+<div class="services">
+<div class="service"><div style="font-size:26px">👕</div><b>Style Consultation</b>
+<p>We are willing to help you choose your correct size and style for your body. Chat us free on WhatsApp.</p></div>
+<div class="service"><div style="font-size:26px">🚚</div><b>Fast Delivery</b>
+<p>We deliver fast than you can ever think of. Free delivery on orders over ₦100,000.</p></div>
+<div class="service"><div style="font-size:26px">🎁</div><b>Gift Sets</b>
+<p>Buy for your brother, friend or partner and get a good packaging for the gifting.</p></div>
+<div class="service"><div style="font-size:26px">📏</div><b>Size Advice</b>
+<p>Not sure your size? Send us your measurement, we will confirm your size before we start.</p></div>
+<div class="service"><div style="font-size:26px">💳</div><b>Secure Payment</b>
+<p>Pay via bank transfer. Your payment is securd until your order is confirmed.</p></div>
+<div class="service">
+  <div style="font-size: 26px; font-family: Baskerville, 'Palatino Linotype', Palatino, 'Century Schoolbook L', 'Times New Roman', serif; color: #6F7AE0;">STYLRFRMHEAVEN</div>
+</div>
+</div>
+</section>
+<style>
+.products-head{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:20px}
+.products-head h2{font-size:26px}
+.order-btn{background:#000;color:#fff;padding:10px 18px;border-radius:5px;font-weight:800;border:none;cursor:pointer}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.card{border:1px solid #eee;border-radius:10px;overflow:hidden;text-align:center;padding-bottom:14px}
+.card img{width:100%;height:260px;object-fit:cover;background:#f5f5f5}
+.card h3{font-size:14px;margin:10px 8px 4px}
+.card .price{font-weight:900;font-size:16px}
+.card .stars{color:#FFB800;font-size:12px}
+.btn-cart{background:#000;color:#fff;width:92%;padding:10px;border:none;border-radius:5px;font-weight:800;cursor:pointer;margin-top:8px}
+.btn-wa{background:#25D366;color:#fff;width:92%;padding:10px;border:none;border-radius:5px;font-weight:800;cursor:pointer;margin-top:6px}
+.btn-mail{background:#D32F2F;color:#fff;width:92%;padding:10px;border:none;border-radius:5px;font-weight:700;cursor:pointer;margin-top:6px;font-size:12px}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.card img{height:190px}}
+</style>
+<section class="section" id="products" style="padding-top:0">
+  <div class="products-head"><h1>PRODUCTS</h1><a href="https://wa.me/2349166665843?text=Hello%20STYLEFRMHEAVEN%20I%20want%20to%20order" target="_blank"><button class="order-btn">ORDER NOW !!! →</button></a></div>
+<div class="grid">
+<!-- 1 --><div class="card"><img src="IMG-20261223-WA0024.jpg">
+<h3>  &nbsp;&nbsp;&nbsp;Alien Tank Top</h3><div class="stars">★★★★★</div>
+<div class="price">₦19,000</div><button class="btn-cart" onclick="addCart()">ADD TO CART</button><a href="https://wa.me/2349166665843?text=I%20want%20to%20buy%20Heaven%20Black%20Hoodie%20-%20N28000" target="_blank"><button class="btn-wa">💬 ORDER ON WHATSAPP</button></a><a href="mailto:akintayob44@gmail.com?subject=I want to buy Alien Tank Top"><button class="btn-mail">📧 ORDER ON GMAIL</button></a></div>
+<!-- 2 --><div class="card"><img src="IMG-20261223-WA0025.jpg">
+<h3>&nbsp;&nbsp;&nbsp;Alien Crop Top(Ladies)</h3><div class="stars">★★★★★</div>
+<div class="price">₦25,000</div><button class="btn-cart" onclick="addCart()">ADD TO CART</button><a href="https://wa.me/2349166665843?text=I%20want%20to%20buy%20Royal%20Blue%20Hoodie" target="_blank"><button class="btn-wa">💬 ORDER ON WHATSAPP</button></a><a href="mailto:akintayob44@gmail.com?subject=I want to buy Alien Crop Top (Ladies)"><button class="btn-mail">📧 ORDER ON GMAIL</button></a></div>
+<!-- 3 --><div class="card"><img src="IMG-20261223-WA0026.jpg">
+<h3>&nbsp;&nbsp;&nbsp; SFH Burning Pain Tees</h3><div class="stars">★★★★★</div><div class="price">₦25,000</div><button class="btn-cart" onclick="addCart()">ADD TO CART</button><a href="https://wa.me/2349166665843?text=I%20want%20to%20buy%20Midnight%20Hoodie" target="_blank"><button class="btn-wa">💬 ORDER ON WHATSAPP</button></a><a href="mailto:akintayob44@gmail.com?subject=I want to buy SFH Burning Pain Tees"><button class="btn-mail">📧 ORDER ON GMAIL</button></a></div>
+<!-- 4 --><div class="card"><img src="IMG-20261223-WA0027.jpg"><h3>Ringer Tees</h3><div class="stars">★★★★★</div><div class="price">₦25,000</div><button class="btn-cart" onclick="addCart()">ADD TO CART</button><a href="https://wa.me/2349166665843?text=I%20want%20to%20buy%20Navy%20Zip%20Hoodie" target="_blank"><button class="btn-wa">💬 ORDER ON WHATSAPP</button></a><a href="mailto:akintayob44@gmail.com?subject=I want to buy Ringer Tees"><button class="btn-mail">📧 ORDER ON GMAIL</button></a></div>
+<!-- 5 --><div class="card"><img src="IMG-20261223-WA0028.jpg"><h3>Bloody Tank Top</h3><div class="stars">★★★★★</div><div class="price">₦19,000</div><button class="btn-cart" onclick="addCart()">ADD TO CART</button><a href="https://wa.me/2349166665843?text=I%20want%20to%20buy%20Black%20Premium%20Hoodie" target="_blank"><button class="btn-wa">💬 ORDER ON WHATSAPP</button></a><a href="mailto:akintayob44@gmail.com?subject=I want to buy Bloody Tank Top"><button class="btn-mail">📧 ORDER ON GMAIL</button></a></div>
+<!-- 6 --><div class="card"><img src="IMG-20261223-WA0029.jpg"><h3>Map Tee</h3><div class="stars">★★★★★</div><div class="price">₦25,000</div><button class="btn-cart" onclick="addCart()">ADD TO CART</button><a href="https://wa.me/2349166665843?text=I%20want%20to%20buy%20Blue%20Street%20Hoodie" target="_blank"><button class="btn-wa">💬 ORDER ON WHATSAPP</button></a><a href="mailto:akintayob44@gmail.com?subject=I want to buy Map Tee"><button class="btn-mail">📧 ORDER ON GMAIL</button></a></div>
+<!-- 7 --><div class="card"><img src="IMG-20261223-WA0030.jpg"><h3>GTA VI Tee</h3><div class="stars">★★★★★</div><div class="price">₦25,000</div><button class="btn-cart" onclick="addCart()">ADD TO CART</button><a href="https://wa.me/2349166665843?text=I%20want%20to%20buy%20Essential%20White%20Tee" target="_blank"><button class="btn-wa">💬 ORDER ON WHATSAPP</button></a><a href="mailto:akintayob44@gmail.com?subject=I want to buy GTA VI Tee"><button class="btn-mail">📧 ORDER ON GMAIL</button></a></div>
+<!-- 8 --><div class="card"><img src="IMG-20261223-WA0031.jpg"><h3>GTA VI Tee</h3><div class="stars">★★★★★</div><div class="price">₦25,000</div><button class="btn-cart" onclick="addCart()">ADD TO CART</button><a href="https://wa.me/2349166665843?text=I%20want%20to%20buy%20Heaven%20Black%20Tee" target="_blank"><button class="btn-wa">💬 ORDER ON WHATSAPP</button></a><a href="mailto:akintayob44@gmail.com?subject=I want to buy GTA VI Tee"><button class="btn-mail">📧 ORDER ON GMAIL</button></a></div>
+<!-- 9 --><div class="card"><img src="IMG-20261223-WA0032.jpg"><h3>Blackout Hoodie</h3><div class="stars">★★★★★</div><div class="price">₦30,000</div><button class="btn-cart" onclick="addCart()">ADD TO CART</button><a href="https://wa.me/2349166665843?text=I%20want%20to%20buy%20Royal%20Blue%20Tee" target="_blank"><button class="btn-wa">💬 ORDER ON WHATSAPP</button></a><a href="mailto:akintayob44@gmail.com?subject=I want to buy Blackout Hoodie"><button class="btn-mail">📧 ORDER ON GMAIL</button></a></div>
+<!-- 10 --><div class="card"><img src="IMG-20261223-WA0033.jpg"><h3>Heaven's Place Tees</h3><div class="stars">★★★★★</div>
+<div class="price">₦25,000</div><button class="btn-cart" onclick="addCart()">ADD TO CART</button><a href="https://wa.me/2349166665843?text=I%20want%20to%20buy%20Oversized%20Graphic%20Tee" target="_blank"><button class="btn-wa">💬 ORDER ON WHATSAPP</button></a><a href="mailto:akintayob44@gmail.com?subject=I want to buy Heaven's Place Tees"><button class="btn-mail">📧 ORDER ON GMAIL</button></a></div>
+<!-- 11 --><div class="card"><img src="IMG-20261223-WA0034.jpg"><h3>Alien Beanie</h3><div class="stars">★★★★★</div>
+<div class="price">₦17,000</div><button class="btn-cart" onclick="addCart()">ADD TO CART</button><a href="https://wa.me/2349166665843?text=I%20want%20to%20buy%20Navy%20Polo%20Tee" target="_blank"><button class="btn-wa">💬 ORDER ON WHATSAPP</button></a><a href="mailto:akintayob44@gmail.com?subject=I want to buy Alien Beanie"><button class="btn-mail">📧 ORDER ON GMAIL</button></a></div>
+<!-- 12 --><div class="card"><img src="IMG-20261223-WA0035.jpg"><h3>Alien Music</h3><div class="stars">★★★★★</div>
+<div class="price">₦28,000</div><button class="btn-cart" onclick="addCart()">ADD TO CART</button><a href="https://wa.me/2349166665843?text=I%20want%20to%20buy%20Black%20Boxy%20Tee" target="_blank"><button class="btn-wa">💬 ORDER ON WHATSAPP</button></a><a href="mailto:akintayob44@gmail.com?subject=I want to buy Alien Music"><button class="btn-mail">📧 ORDER ON GMAIL</button></a></div>
+<!-- 13 --><div class="card"><img src="IMG-20261223-WA0036.jpg"><h3>SFH Ringer Tee</h3><div class="stars">★★★★★</div><div class="price">₦25,000</div><button class="btn-cart" onclick="addCart()">ADD TO CART</button><a href="https://wa.me/2349166665843?text=I%20want%20to%20buy%20Black%20Cargo%20Trouser" target="_blank"><button class="btn-wa">💬 ORDER ON WHATSAPP</button></a><a href="mailto:akintayob44@gmail.com?subject=I want to buy SFH Ringer Tee"><button class="btn-mail">📧 ORDER ON GMAIL</button></a></div>
+<!-- 14 --><div class="card"><img src="IMG-20261223-WA0037.jpg"><h3>Stylefrmheaven Polo</h3><div class="stars">★★★★★</div>
+<div class="price">₦30,000</div><button class="btn-cart" onclick="addCart()">ADD TO CART</button><a href="https://wa.me/2349166665843?text=I%20want%20to%20buy%20Navy%20Chinos" target="_blank"><button class="btn-wa">💬 ORDER ON WHATSAPP</button></a><a href="mailto:akintayob44@gmail.com?subject=I want to buy Stylefrmheaven Polo"><button class="btn-mail">📧 ORDER ON GMAIL</button></a></div>
+<!-- 15 --><div class="card"><img src="IMG-20261223-WA0038.jpg"><h3>SFH Ringer Tee</h3><div class="stars">★★★★★</div>
+<div class="price">₦25,000</div><button class="btn-cart" onclick="addCart()">ADD TO CART</button><a href="https://wa.me/2349166665843?text=I%20want%20to%20buy%20Blue%20Baggy%20Jeans" target="_blank"><button class="btn-wa">💬 ORDER ON WHATSAPP</button></a><a href="mailto:akintayob44@gmail.com?subject=I want to buy SFH Ringer Tee"><button class="btn-mail">📧 ORDER ON GMAIL</button></a></div>
+<!-- 16 --><div class="card"><img src="IMG-20261223-WA0039.jpg"><h3>YAMI Tee</h3><div class="stars">★★★★★</div>
+<div class="price">₦20,000</div><button class="btn-cart" onclick="addCart()">ADD TO CART</button><a href="https://wa.me/2349166665843?text=I%20want%20to%20buy%20Black%20Slim%20Jeans" target="_blank"><button class="btn-wa">💬 ORDER ON WHATSAPP</button></a><a href="mailto:akintayob44@gmail.com?subject=I want to buy YAMI Tee"><button class="btn-mail">📧 ORDER ON GMAIL</button></a></div>
+<!-- 17 --><div class="card"><img src="IMG-20261223-WA0040.jpg"><h3>Stylefrmheaven Half Cap</h3><div class="stars">★★★★★</div>
+<div class="price">₦17,000</div><button class="btn-cart" onclick="addCart()">ADD TO CART</button><a href="https://wa.me/2349166665843?text=I%20want%20to%20buy%20Grey%20Jogger" target="_blank"><button class="btn-wa">💬 ORDER ON WHATSAPP</button></a><a href="mailto:akintayob44@gmail.com?subject=I want to buy Stylefrmheaven Half Cap"><button class="btn-mail">📧 ORDER ON GMAIL</button></a></div>
+<!-- 18 --><div class="card"><img src="IMG-20261223-WA0041.jpg"><h3>Stylefrmheaven Cloudy Tee</h3><div class="stars">★★★★★</div>
+<div class="price">₦25,000</div><button class="btn-cart" onclick="addCart()">ADD TO CART</button><a href="https://wa.me/2349166665843?text=I%20want%20to%20buy%20Heaven%202-Piece%20Set%20Black" target="_blank"><button class="btn-wa">💬 ORDER ON WHATSAPP</button></a><a href="mailto:akintayob44@gmail.com?subject=I want to buy Stylefrmheaven Cloudy Tee"><button class="btn-mail">📧 ORDER ON GMAIL</button></a></div>
+<!-- 19 --><div class="card"><img src="IMG-20261223-WA0042.jpg"><h3>SFH Map Tee</h3><div class="stars">★★★★★</div>
+<div class="price">₦40,000</div><button class="btn-cart" onclick="addCart()">ADD TO CART</button><a href="https://wa.me/2349166665843?text=I%20want%20to%20buy%20Royal%20Blue%202-Piece%20Set" target="_blank"><button class="btn-wa">💬 ORDER ON WHATSAPP</button></a><a href="mailto:akintayob44@gmail.com?subject=I want to buy SFH Map Tee"><button class="btn-mail">📧 ORDER ON GMAIL</button></a></div>
+<!-- 20 --><div class="card"><img src="IMG-20261223-WA0043.jpg"><h3>Alien Tracksuit</h3><div class="stars">★★★★★</div>
+<div class="price">₦68,000</div><button class="btn-cart" onclick="addCart()">ADD TO CART</button><a href="https://wa.me/2349166665843?text=I%20want%20to%20buy%20Navy%20Knit%20Set" target="_blank"><button class="btn-wa">💬 ORDER ON WHATSAPP</button></a><a href="mailto:akintayob44@gmail.com?subject=I want to buy Alien Tracksuit"><button class="btn-mail">📧 ORDER ON GMAIL</button></a></div>
+<!-- 21 --><div class="card"><img src="IMG-20261223-WA0044.jpg"><h3>Swag 2 Piece</h3><div class="stars">★★★★★</div>
+<div class="price">₦50,000</div><button class="btn-cart" onclick="addCart()">ADD TO CART</button><a href="https://wa.me/2349166665843?text=I%20want%20to%20buy%20Black%20Tracksuit%20Set" target="_blank"><button class="btn-wa">💬 ORDER ON WHATSAPP</button></a><a href="mailto:akintayob44@gmail.com?subject=I want to buy Swag 2 Piece"><button class="btn-mail">📧 ORDER ON GMAIL</button></a></div>
+<!-- 22 --><div class="card"><img src="IMG-20261223-WA0045.jpg"><h3>Stylefrmheaven Camo</h3><div class="stars">★★★★★</div>
+<div class="price">₦26,500</div><button class="btn-cart" onclick="addCart()">ADD TO CART</button><a href="https://wa.me/2349166665843?text=I%20want%20to%20buy%20Blue%20Lounge%20Set" target="_blank"><button class="btn-wa">💬 ORDER ON WHATSAPP</button></a><a href="mailto:akintayob44@gmail.com?subject=I want to buy Stylefrmheaven Camo"><button class="btn-mail">📧 ORDER ON GMAIL</button></a></div>
+<!-- 23 --><div class="card"><img src="IMG-20261223-WA0046.jpg"><h3>Stylefrmheaven 2 Piece</h3><div class="stars">★★★★★</div>
+<div class="price">₦60,000</div><button class="btn-cart" onclick="addCart()">ADD TO CART</button><a href="https://wa.me/2349166665843?text=I%20want%20to%20buy%20Heaven%20Black%20Cap" target="_blank"><button class="btn-wa">💬 ORDER ON WHATSAPP</button></a><a href="mailto:akintayob44@gmail.com?subject=I want to buy Stylefrmheaven 2 Piece"><button class="btn-mail">📧 ORDER ON GMAIL</button></a></div>
+<!-- 24 --><div class="card"><img src="IMG-20261223-WA0047.jpg"><h3>Alien Tracksuit</h3><div class="stars">★★★★★</div>
+<div class="price">₦70,000</div><button class="btn-cart" onclick="addCart()">ADD TO CART</button><a href="https://wa.me/2349166665843?text=I%20want%20to%20buy%20Royal%20Blue%20Cap" target="_blank"><button class="btn-wa">💬 ORDER ON WHATSAPP</button></a><a href="mailto:akintayob44@gmail.com?subject=I want to buy Alien Tracksuit"><button class="btn-mail">📧 ORDER ON GMAIL</button></a></div>
+<!-- 25 --><div class="card"><img src="IMG-20261223-WA0048.jpg"><h3>Skating Alien</h3><div class="stars">★★★★★</div>
+<div class="price">₦27,000</div><button class="btn-cart" onclick="addCart()">ADD TO CART</button><a href="https://wa.me/2349166665843?text=I%20want%20to%20buy%20Black%20Leather%20Jacket" target="_blank"><button class="btn-wa">💬 ORDER ON WHATSAPP</button></a><a href="mailto:akintayob44@gmail.com?subject=I want to buy Skating Alien(Longsleeve)"><button class="btn-mail">📧 ORDER ON GMAIL</button></a></div>
+<!-- 26 --><div class="card"><img src="IMG-20261223-WA0049.jpg"><h3>GTA Tee</h3><div class="stars">★★★★★</div>
+<div class="price">₦25,000</div><button class="btn-cart" onclick="addCart()">ADD TO CART</button><a href="https://wa.me/2349166665843?text=I%20want%20to%20buy%20Navy%20Bomber%20Jacket" target="_blank"><button class="btn-wa">💬 ORDER ON WHATSAPP</button></a><a href="mailto:akintayob44@gmail.com?subject=I want to buy Skating Alien"><button class="btn-mail">📧 ORDER ON GMAIL</button></a></div>
+<!-- 27 --><div class="card"><img src="IMG-20261223-WA0050.jpg">
+<h3>Skating Alien </h3>
+<div class="stars">★★★★★</div>
+<div class="price">₦25,000</div>
+<button class="btn-cart" onclick="addCart()">ADD TO CART</button><a href="https://wa.me/2349166665843?text=I%20want%20to%20buy%20Blue%20Denim%20Jacket" target="_blank"><button class="btn-wa">💬 ORDER ON WHATSAPP</button></a><a href="mailto:akintayob44@gmail.com?subject=I want to buy GTA Tee"><button class="btn-mail">📧 ORDER ON GMAIL</button></a></div>
+<!-- 28 --><div class="card"><img src="IMG-20261223-WA0051.jpg">
+<h3>Stylefrmheaven Doublewaist Pant</h3><div class="stars">★★★★★</div><div class="price">₦52,000</div><button class="btn-cart" onclick="addCart()">ADD TO CART</button><a href="https://wa.me/2349166665843?text=I%20want%20to%20buy%20Black%20Puffer%20Jacket" target="_blank"><button class="btn-wa">💬 ORDER ON WHATSAPP</button></a><a href="mailto:akintayob44@gmail.com?subject=I want to buy Alien Double Waist Pant"><button class="btn-mail">📧 ORDER ON GMAIL</button></a></div>
+<!-- 29 --><div class="card"><img src="IMG-20261223-WA0052.jpg">
+<h3>SFH Tracksuit</h3><div class="stars">★★★★★</div>
+<div class="price">₦62,000</div><button class="btn-cart" onclick="addCart()">ADD TO CART</button><a href="https://wa.me/2349166665843?text=I%20want%20to%20buy%20Heaven%20Varsity%20Jacket" target="_blank"><button class="btn-wa">💬 ORDER ON WHATSAPP</button></a><a href="mailto:akintayob44@gmail.com?subject=I want to buy Stylefrmheaven Tracksuit"><button class="btn-mail">📧 ORDER ON GMAIL</button></a></div>
+<!-- 30 --><div class="card"><img src="IMG-20261223-WA0054.jpg"><h3>SFH Wax Pant</h3><div class="stars">★★★★★</div>
+<div class="price">₦35,000</div><button class="btn-cart" onclick="addCart()">ADD TO CART</button><a href="https://wa.me/2349166665843?text=I%20want%20to%20buy%20Black%20Snapback%20Cap" target="_blank"><button class="btn-wa">💬 ORDER ON WHATSAPP</button></a><a href="mailto:akintayob44@gmail.com?subject=I want to buy SFH Wax Pant"><button class="btn-mail">📧 ORDER ON GMAIL</button></a></div>
+<!-- 30 --><div class="card"><img src="IMG-20261223-WA0053.jpg"><h3>Alien Tracksuit</h3><div class="stars">★★★★★</div>
+<div class="price">₦70,000</div><button class="btn-cart" onclick="addCart()">ADD TO CART</button><a href="https://wa.me/2349166665843?text=I%20want%20to%20buy%20Black%20Snapback%20Cap" target="_blank"><button class="btn-wa">💬 ORDER ON WHATSAPP</button></a><a href="mailto:akintayob44@gmail.com?subject=I want to buy Alien Tracksuit"><button class="btn-mail">📧 ORDER ON GMAIL</button></a></div>
+<!-- 30 --><div class="card"><img src="IMG-20261223-WA0055.jpg"><h3>Stylefrmheaven Tee</h3><div class="stars">★★★★★</div><div class="price">₦20,000</div><button class="btn-cart" onclick="addCart()">ADD TO CART</button><a href="https://wa.me/2349166665843?text=I%20want%20to%20buy%20Black%20Snapback%20Cap" target="_blank"><button class="btn-wa">💬 ORDER ON WHATSAPP</button></a><a href="mailto:akintayob44@gmail.com?subject=I want to buy Stylefrmheaven tee"><button class="btn-mail">📧 ORDER ON GMAIL</button></a></div>
+</div>
+</section>
+<style>
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px}
+.contact-grid h3{font-size:22px;margin-bottom:10px}
+.contact-grid p{font-size:14px;color:#444;margin:5px 0}
+.btn-green{background:#25D366;color:#fff;border:none;padding:12px 22px;border-radius:5px;font-weight:800;cursor:pointer;margin-top:12px}
+.btn-red{background:#D32F2F;color:#fff;border:none;padding:12px 22px;border-radius:5px;font-weight:800;cursor:pointer;margin-top:8px}
+label{font-size:13px;font-weight:700;display:block;margin:12px 0 5px}
+input,textarea{width:100%;padding:12px;border:1px solid #ddd;border-radius:6px;font-family:inherit}
+.btn-send{background:#0066FF;color:#fff;border:none;padding:14px;border-radius:5px;font-weight:800;cursor:pointer;width:100%;margin-top:14px}
+footer{background:#05070F;color:#CBD5E1}
+.foot-in{max-width:1200px;margin:auto;padding:40px 30px 20px;display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:20px}
+.foot-in h4{color:#fff;margin-bottom:10px}
+.foot-in a{display:block;margin:6px 0;font-size:14px}
+.foot-logo{color:#fff;font-size:20px;font-weight:900}
+.foot-logo span{color:#0066FF}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.15);max-width:1200px;margin:auto;padding:15px 30px;font-size:12px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+@media(max-width:800px){.contact-grid,.foot-in{grid-template-columns:1fr}}
+</style>
+<section class="section" id="contact" style="padding-top:0">
+<div class="sec-title"><small>CONTACT US</small><h2>Get In Touch</h2></div>
+<div class="contact-grid">
+<div>
+<h3>Get In Touch</h3>
+<p><b>WhatsApp / Call:</b> 09166665843</p>
+<p><b>Email:</b> akintayob44@gmail.com</p>
+<p><b>Location:</b> Isolo Lagos, Nigeria</p>
+<p><b>Hours:</b> Mon - Sun: 8am - 10pm</p>
+<p>We are online everyday. Chat us for fastest reply — size, price, delivery, wholesale.</p>
+<a href="https://wa.me/2349166665843?text=Hello%20STYLEFRMHEAVEN%20I%20want%20to%20order" target="_blank"><button class="btn-green">💬 CHAT ON WHATSAPP</button></a><br>
+<a href="mailto:akintayob44@gmail.com"><button class="btn-red">✉️ EMAIL US</button></a>
+</div>
+<div>
+<h3>Send Message</h3>
+<p style="color:#666">Fill this form to send us a message on Whatsapp.</p>
+<form onsubmit="sendMsg(event)">
+<label>Your Name *</label><input id="cName" placeholder="Your Name" required>
+<label>Your WhatsApp Number *</label><input id="cPhone" placeholder="Your WhatsApp Number" required>
+<label>What do you want? *</label><textarea id="cMsg" rows="3" placeholder="What do you want?" required></textarea>
+<button class="btn-send" type="submit">SEND ON WHATSAPP →</button>
+</form>
+</div>
+</div>
+</section>
+<footer>
+<div class="foot-in">
+<div><div class="foot-logo">STYLE<span>FRM</span>HEAVEN</div><p style="font-size:14px;margin-top:10px">Sharp style for every man, every day. Original clothes, good price, fast delivery.</p></div>
+<div><h4>QUICK LINKS</h4><a href="#home">Home</a><a href="#about">About Us</a><a href="#services">Our Services</a><a href="#products">Products</a><a href="#contact">Contact Us</a></div>
+<div><h4>CUSTOMER CARE</h4><a href="#about">Size Guide</a><a href="#about">Delivery Info</a><a href="#about">Exchange Policy</a><a href="#contact">Track Order</a><a href="#contact">FAQs</a></div>
+<div><h4>CONTACT</h4>
+<a href="https://wa.me/2349166665843">WhatsApp: 09166665843</a><a href="mailto:akintayob44@gmail.com">Email: akintayob44@gmail.com</a><a href="#">Location: Isolo Lagos, Nigeria</a><a href="#"> Tiktok: @kodakfrmda0</a></div>
+</div>
+<div class="foot-bottom"><span>© 2026 STYLEFRMHEAVEN. All Rights Reserved.</span><span>Black & Blue Edition • Made in Lagos</span></div>
+</footer>
+<script>
+let cart=0;
+function addCart(){cart++;document.getElementById('cartCount').innerText=cart;alert('Added to cart! Total: '+cart+' item(s). Chat us on WhatsApp to checkout.');}
+function sendMsg(e){
+e.preventDefault();
+var n=document.getElementById('cName').value;
+var p=document.getElementById('cPhone').value;
+var m=document.getElementById('cMsg').value;
+var text="Hello STYLEFRMHEAVEN, my name is "+n+". My WhatsApp number is "+p+". I want: "+m;
+window.open('https://wa.me/2349166665843?text='+encodeURIComponent(text),'_blank');
+}
+</script>
+</body>
+</html>
